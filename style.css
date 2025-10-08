@@ -1,0 +1,39 @@
+
+.button btn btn-primary{
+	margin-left: 40px;
+}
+
+body {
+    background-color: #f8f9fa;
+}
+
+.list-group-item {
+    border: none;
+}
+
+.card {
+    border: 1px solid #e3e3e3;
+    border-radius: 0.5rem;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.carousel-inner img {
+    max-height: 400px; /* Adjust carousel image height */
+}
+
+@media (max-width: 768px) {
+    .col-md-2 {
+        display: none; /* Hide category on mobile */
+    }
+    
+    .card {
+        width: 100%; /* Full width cards on mobile */
+    }
+	.col-md-2{
+		display: none;
+	}
+}
